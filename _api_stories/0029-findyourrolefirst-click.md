@@ -1,6 +1,6 @@
 ---
-title: Free job search MCP servers and job APIs in 2026
-link: https://findyourrolefirst.click/blog/free-job-search-mcp-servers
+title: Is there a LinkedIn job search MCP server?
+link: https://findyourrolefirst.click/blog/linkedin-job-search-mcp
 published: '2026-10-18'
 provider: findyourrolefirst-click
 repo: https://github.com/api-evangelist/findyourrolefirst-click
